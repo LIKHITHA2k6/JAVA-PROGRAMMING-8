@@ -1,0 +1,16 @@
+import java.util.scanner;
+class employee{
+public static void main(String[]args){
+scanner sc=new scanner(system.n);
+system.out println("enter a name of employee:");
+String name=sc.nextLine();
+system.out println("enter a age of employee:");
+int age=sc.nextInt();
+system.out println("enter a  of salary employee:");
+double salary=sc.nextDouble();
+system.out println("enter a phone number of  employee:");
+long phone=sc.nextLong();
+
+
+
+
